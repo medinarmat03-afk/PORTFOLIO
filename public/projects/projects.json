@@ -13,8 +13,8 @@
     "entry": "index.html",
     "accent": "#f4c95d",
     "year": "2026",
-    "thumbnail": "/projects/gradetrack/thumbnail.jpg",
-    "download": "/projects/downloads/gradetrack.zip"
+    "thumbnail": "projects/gradetrack/thumbnail.jpg",
+    "download": "projects/downloads/gradetrack.zip"
   },
   {
     "slug": "beatstrike-python",
@@ -31,7 +31,7 @@
     "entry": "index.html",
     "accent": "#ff646e",
     "year": "2026",
-    "thumbnail": "/projects/beatstrike-python/favicon.png",
+    "thumbnail": "projects/beatstrike-python/favicon.png",
     "download": "https://github.com/medinarmat03-afk/BEATSTRIKE/archive/refs/heads/claude/web-port.zip"
   },
   {
@@ -49,7 +49,7 @@
     "entry": "index.html",
     "accent": "#f39237",
     "year": "2026",
-    "thumbnail": "/projects/pinoypoly/index.png",
+    "thumbnail": "projects/pinoypoly/index.png",
     "download": "https://github.com/medinarmat03-afk/PINOYPOLYVersionko/archive/refs/heads/main.zip"
   }
 ]

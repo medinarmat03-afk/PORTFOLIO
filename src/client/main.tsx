@@ -6,7 +6,7 @@ import './style.css'
 const PROFILE = {
   name: 'Ralph Matthew M. Medina',
   shortName: 'Ralph Medina',
-  avatar: '/avatar.webp',
+  avatar: 'avatar.webp',
   role: 'Student developer · Vibe coder',
   intro:
     'I build small web apps. Open one below and try it in this page. Nothing to install.',
@@ -39,7 +39,7 @@ function useProjects() {
     let live = true
     void (async () => {
       try {
-        const response = await fetch('/projects/projects.json')
+        const response = await fetch('projects/projects.json')
         if (!response.ok) throw new Error('The project list did not load.')
         const list = (await response.json()) as Manifest
         if (live) setProjects(Array.isArray(list) ? list : [])
@@ -88,7 +88,7 @@ function App() {
   return (
     <main>
       <header className="topbar">
-        <a className="wordmark" href="/">
+        <a className="wordmark" href="./">
           {PROFILE.shortName}
         </a>
         <nav className="topnav">
@@ -237,7 +237,7 @@ function App() {
 }
 
 function Player({ project, onClose }: { project: Project; onClose: () => void }) {
-  const src = `/projects/${project.slug}/${project.entry}`
+  const src = `projects/${project.slug}/${project.entry}`
   return (
     <section className="player" aria-labelledby="player-title">
       <div className="player-head">
