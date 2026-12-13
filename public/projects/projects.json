@@ -1,0 +1,55 @@
+[
+  {
+    "slug": "gradetrack",
+    "title": "GradeTrack",
+    "description": "A grade tracker for school work. Add subjects, record scores, and see what you need to reach your target grade. Accounts and data stay in your browser.",
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "localStorage"
+    ],
+    "repo": "https://github.com/medinarmat03-afk/GRADE-TRACKER",
+    "entry": "index.html",
+    "accent": "#f4c95d",
+    "year": "2026",
+    "thumbnail": "/projects/gradetrack/thumbnail.jpg",
+    "download": "/projects/downloads/gradetrack.zip"
+  },
+  {
+    "slug": "beatstrike-python",
+    "title": "BEATSTRIKE \u2014 Python edition",
+    "description": "The pygame game from fp.py and bp.py, built for the browser with pygbag. The Python code runs in your browser. Full menu and story levels, all characters from character.py, and the 15 songs from the repo. The game file is big (86 MB) and loads once.",
+    "tags": [
+      "Python",
+      "pygame",
+      "pygbag",
+      "WebAssembly",
+      "Game"
+    ],
+    "repo": "https://github.com/medinarmat03-afk/BEATSTRIKE/tree/claude/web-port",
+    "entry": "index.html",
+    "accent": "#ff646e",
+    "year": "2026",
+    "thumbnail": "/projects/beatstrike-python/favicon.png",
+    "download": "https://github.com/medinarmat03-afk/BEATSTRIKE/archive/refs/heads/claude/web-port.zip"
+  },
+  {
+    "slug": "pinoypoly",
+    "title": "PinoyPoly \u2014 Bahay Kubo edition",
+    "description": "A Filipino Monopoly-style board game: 40 spaces, dice, buying streets, Bahay Kubo houses, Red Hotels, Chance and Community Chest cards, and bots. Written in Godot 4 and rebuilt for the browser in GDScript. You play against three bots. Click the dice or press Space to roll.",
+    "tags": [
+      "Godot 4",
+      "GDScript",
+      "WebAssembly",
+      "Game",
+      "Board game"
+    ],
+    "repo": "https://github.com/medinarmat03-afk/PINOYPOLYVersionko",
+    "entry": "index.html",
+    "accent": "#f39237",
+    "year": "2026",
+    "thumbnail": "/projects/pinoypoly/index.png",
+    "download": "https://github.com/medinarmat03-afk/PINOYPOLYVersionko/archive/refs/heads/main.zip"
+  }
+]
