@@ -259,7 +259,7 @@ function Player({ project, onClose }: { project: Project; onClose: () => void })
           src={src}
           title={`${project.title} live preview`}
           loading="eager"
-          allow="fullscreen"
+          allow="fullscreen; display-capture"
         />
       </div>
       <p className="muted small">
