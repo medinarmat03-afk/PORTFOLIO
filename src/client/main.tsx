@@ -24,7 +24,7 @@ type Project = {
   description: string
   tags: string[]
   repo: string
-  entry: string
+  entry?: string
   accent: string
   year?: string
   download?: string
@@ -187,9 +187,11 @@ function App() {
                       ))}
                     </ul>
                     <div className="card-actions">
-                      <button onClick={() => player.play(project.slug)}>
-                        Play
-                      </button>
+                      {project.entry && (
+                        <button onClick={() => player.play(project.slug)}>
+                          Play
+                        </button>
+                      )}
                       {project.download && (
                         <a
                           className="button ghost"
@@ -237,7 +239,7 @@ function App() {
 }
 
 function Player({ project, onClose }: { project: Project; onClose: () => void }) {
-  const src = `projects/${project.slug}/${project.entry}`
+  const src = project.entry ? `projects/${project.slug}/${project.entry}` : ''
   return (
     <section className="player" aria-labelledby="player-title">
       <div className="player-head">

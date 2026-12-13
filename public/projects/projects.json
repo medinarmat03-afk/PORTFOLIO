@@ -51,5 +51,20 @@
     "year": "2026",
     "thumbnail": "projects/pinoypoly/index.png",
     "download": "https://github.com/medinarmat03-afk/PINOYPOLYVersionko/archive/refs/heads/main.zip"
+  },
+  {
+    "slug": "openscaler",
+    "title": "OpenScaler",
+    "description": "A free Python tool that scales any windowed game to fullscreen with high-quality filters and light frame generation. Control it from your Android phone over LAN or the internet. Runs on Windows.",
+    "tags": [
+      "Python",
+      "Windows",
+      "WebSockets",
+      "Frame generation"
+    ],
+    "repo": "https://github.com/medinarmat03-afk/Openscaler",
+    "accent": "#3dd68c",
+    "year": "2026",
+    "download": "https://github.com/medinarmat03-afk/Openscaler/archive/refs/heads/main.zip"
   }
 ]
